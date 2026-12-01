@@ -51,7 +51,7 @@ jobs:
           if tag != "v" + version:
               raise SystemExit(f"Tag {tag!r} does not match package version v{version}")
           PY
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Validate development Trace and Data Bridge JavaScript
